@@ -314,14 +314,29 @@
     .itin-day-pill small { display: block; font-size: 10px; font-weight: 800; opacity: 0.78; line-height: 1.1; }
     .itin-day-pill span { display: block; font-size: 12px; font-weight: 800; line-height: 1.25; }
     .itin-alert-box { display: flex; gap: 10px; align-items: flex-start; background: #FFF4DC; border: 1.5px solid #F3D9A4; border-radius: 16px; padding: 12px 14px; margin-bottom: 12px; font-size: 12.5px; line-height: 1.5; color: #5E4322; }
-    .itin-tl-row { display: flex; gap: 12px; position: relative; padding-bottom: 16px; }
+    .itin-day-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 10px; padding-bottom: 12px; margin-bottom: 14px; border-bottom: 1.5px dashed #F3D9E2; }
+    .itin-day-badge { display: inline-flex; align-items: center; padding: 2px 9px; border-radius: 999px; background: var(--coral); color: #fff; font-size: 11px; font-weight: 900; letter-spacing: 0.3px; }
+    .itin-day-sub { display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px; background: #FFF4F7; border: 1px solid var(--border); font-size: 12px; font-weight: 700; color: #6E4E5A; white-space: nowrap; }
+    .itin-tl-row { display: flex; gap: 10px; position: relative; padding-bottom: 16px; }
     .itin-tl-row:last-child { padding-bottom: 2px; }
-    .itin-tl-left { width: 46px; flex-shrink: 0; display: flex; flex-direction: column; align-items: center; position: relative; }
-    .itin-tl-time { font-size: 12px; font-weight: 800; color: var(--text); margin-bottom: 6px; letter-spacing: -0.2px; }
-    .itin-tl-icon { width: 34px; height: 34px; border-radius: 999px; display: flex; align-items: center; justify-content: center; font-size: 16px; z-index: 1; border: 2px solid #fff; box-shadow: 0 2px 6px rgba(74,51,61,0.1); }
-    .itin-tl-row:not(:last-child) .itin-tl-left::after { content: ''; position: absolute; top: 56px; bottom: -4px; left: 50%; width: 2px; background: var(--border); transform: translateX(-50%); }
-    .itin-code-pill { display: inline-flex; align-items: center; gap: 5px; margin-top: 6px; padding: 4px 10px; border-radius: 9px; background: #FFF8FA; border: 1.5px solid var(--border); font-family: ui-monospace, monospace; font-size: 12px; font-weight: 800; color: var(--text); cursor: pointer; }
-    .itin-place-link { display: inline-flex; align-items: center; gap: 3px; font-size: 12px; font-weight: 700; color: #3D8A82; text-decoration: underline; margin-top: 2px; }
+    .itin-tl-left { width: 48px; flex-shrink: 0; display: flex; flex-direction: column; align-items: center; position: relative; }
+    .itin-tl-time { font-size: 12.5px; font-weight: 900; color: var(--text); margin-bottom: 6px; letter-spacing: -0.2px; font-variant-numeric: tabular-nums; }
+    .itin-tl-time.empty { font-size: 10.5px; font-weight: 700; color: var(--muted); }
+    .itin-tl-icon { width: 38px; height: 38px; border-radius: 999px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; z-index: 1; border: 1.5px solid #3C3236; box-shadow: 0 2px 6px rgba(74,51,61,0.08); }
+    .itin-tl-row:not(:last-child) .itin-tl-left::after { content: ''; position: absolute; top: 62px; bottom: -2px; left: 50%; width: 2px; background: #EFE0E6; transform: translateX(-50%); }
+    .itin-item-body { flex: 1; min-width: 0; background: #FFFDFB; border: 1px solid #F2E2E8; border-radius: 14px; padding: 11px 12px; }
+    .itin-item-title { font-size: 15px; font-weight: 800; line-height: 1.35; color: var(--text); word-break: break-word; }
+    .itin-kv-list { display: flex; flex-direction: column; gap: 5px; margin-top: 8px; }
+    .itin-kv-row { display: flex; align-items: baseline; gap: 8px; font-size: 12.5px; line-height: 1.45; color: #5C4650; }
+    .itin-kv-key { flex-shrink: 0; min-width: 44px; font-size: 11px; font-weight: 800; color: #8A6A77; background: #FFF0F4; padding: 1px 6px; border-radius: 6px; text-align: center; }
+    .itin-sublist { margin-top: 8px; padding: 8px 10px; border-radius: 10px; background: #FFF8FA; border: 1px solid #F3E3E9; display: flex; flex-direction: column; gap: 7px; }
+    .itin-sublist-title { font-size: 11px; font-weight: 800; color: #8A6A77; margin-bottom: 1px; }
+    .itin-subitem { display: flex; align-items: flex-start; gap: 7px; font-size: 12.5px; line-height: 1.4; color: #4A333D; }
+    .itin-subnum { width: 18px; height: 18px; border-radius: 999px; background: #FFE3EC; color: #B84C6E; font-size: 10.5px; font-weight: 900; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+    .itin-submeta { font-size: 11.5px; color: #7C6670; margin-top: 1px; }
+    .itin-code-pill { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; padding: 5px 11px; border-radius: 10px; background: #FFFFFF; border: 1.5px solid #EBD3DC; font-family: ui-monospace, monospace; font-size: 12px; font-weight: 800; color: var(--text); cursor: pointer; box-shadow: 0 2px 6px rgba(74,51,61,0.04); }
+    .itin-warn-box { display: flex; align-items: flex-start; gap: 6px; margin-top: 8px; padding: 7px 10px; border-radius: 10px; background: #FFF4DC; border: 1px solid #F3D9A4; font-size: 12px; line-height: 1.45; color: #8A5311; font-weight: 700; }
+    .itin-place-link { display: inline-flex; align-items: flex-start; gap: 4px; font-size: 12px; font-weight: 700; color: #2F7E76; text-decoration: none; background: #EEF8F6; border: 1px solid #CBE8E3; border-radius: 8px; padding: 3px 8px; margin-top: 6px; line-height: 1.35; word-break: break-word; }
   </style>
 </head>
 <body>
@@ -879,18 +894,29 @@
         </div>
       </div>
 
-      <!-- 8. TICKETS WALLET VIEW -->
+      <!-- 8. TICKETS WALLET VIEW (Multi-screenshot + AI extract booking code / PIN / key info) -->
       <div id="page-tickets" class="hidden">
         <div class="dark-card">
-          <div style="font-size:14px;font-weight:800;margin-bottom:8px">存入車票、門票 QR Code 或訂位代碼（離線可出示）</div>
-          <input id="ticket-title" type="text" class="input-dark" placeholder="票券名稱（例：Haruka 車票 / teamLab）" />
-          <input id="ticket-code" type="text" class="input-dark mt-2" placeholder="訂位代號或備註（選填）" />
-          <div style="display:flex;gap:8px;margin-top:10px">
-            <button id="ticket-img-btn" type="button" class="btn-outline" style="flex:1"><span class="cute-mini"><svg width="14" height="14" viewBox="0 0 44 44" fill="none"><path d="M13 17C17 11 29 12 32 19C35 26 28 33 19 32C12 31 9 22 13 17Z" fill="#F8D86B" opacity="0.88"/><rect x="12" y="13" width="20" height="18" rx="3" stroke="#2D2528" stroke-width="2.1"/><circle cx="18" cy="19" r="2" fill="#2D2528"/><path d="M13 28L19 22L24 27L27 24L31 28" stroke="#2D2528" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span> 附票券截圖</button>
-            <button id="ticket-save-btn" type="button" class="btn-coral" style="flex:1">儲存票券</button>
-            <input id="ticket-img-input" type="file" accept="image/*" class="hidden" />
-          </div>
-          <div id="ticket-pending-msg" style="font-size:11px;color:var(--teal);margin-top:6px"></div>
+          <div style="font-size:14.5px;font-weight:800;margin-bottom:4px">存入截圖，自動整理單號、PIN 碼與重點</div>
+          <div style="font-size:12px;color:var(--muted);margin-bottom:10px">支援一次選多張截圖（離線也能直接出示原圖與 QR Code）</div>
+          <button id="ticket-img-btn" type="button" class="btn-yellow" style="width:100%;margin-bottom:8px">
+            <span class="cute-mini"><svg width="14" height="14" viewBox="0 0 44 44" fill="none"><path d="M13 17C17 11 29 12 32 19C35 26 28 33 19 32C12 31 9 22 13 17Z" fill="#F8D86B" opacity="0.88"/><rect x="12" y="13" width="20" height="18" rx="3" stroke="#2D2528" stroke-width="2.1"/><circle cx="18" cy="19" r="2" fill="#2D2528"/><path d="M13 28L19 22L24 27L27 24L31 28" stroke="#2D2528" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span>選取票券／訂房截圖（可多選）</span>
+          </button>
+          <input id="ticket-img-input" type="file" accept="image/*" multiple class="hidden" />
+          <div id="ticket-stage-grid" class="itin-thumb-grid" style="margin:6px 0"></div>
+          <button id="ticket-ai-btn" type="button" class="btn-coral hidden" style="width:100%;margin-bottom:10px;padding:12px 14px;font-size:14px">
+            <span class="cute-mini"><svg width="14" height="14" viewBox="0 0 44 44" fill="none"><path d="M13 17C17 11 29 12 32 19C35 26 28 33 19 32C12 31 9 22 13 17Z" fill="#F8D86B" opacity="0.9"/><path d="M22 11L24.5 19.5L33 22L24.5 24.5L22 33L19.5 24.5L11 22L19.5 19.5L22 11Z" stroke="#2D2528" stroke-width="2" stroke-linejoin="round"/></svg></span>
+            <span id="ticket-ai-label">AI 自動整理並存入票夾</span>
+          </button>
+          <div id="ticket-pending-msg" style="font-size:12px;color:var(--teal);margin-bottom:8px"></div>
+          <details style="margin-top:2px">
+            <summary style="font-size:12.5px;font-weight:700;color:var(--muted);cursor:pointer;list-style:none">手動輸入票券資訊（選填） ▾</summary>
+            <input id="ticket-title" type="text" class="input-dark mt-2" placeholder="票券名稱（例：Haruka 車票 / teamLab）" />
+            <input id="ticket-code" type="text" class="input-dark mt-2" placeholder="訂房號碼 / 預約代號（選填）" />
+            <input id="ticket-pin" type="text" class="input-dark mt-2" placeholder="PIN 碼 / 驗證碼（選填）" />
+            <button id="ticket-save-btn" type="button" class="btn-outline mt-2" style="width:100%">手動儲存票券</button>
+          </details>
         </div>
         <div id="ticket-list"></div>
       </div>
@@ -2355,13 +2381,106 @@ ${text}`;
       let stagedItinFiles = [];
       let itinMeta = loadJSON('jp_itin_meta', { tripTitle: '我的日本行程', alert: '' });
       const ITIN_TYPE_UI = {
-        flight: { icon: '✈️', bg: '#4E7B78' },
-        hotel: { icon: '🛏️', bg: '#D69445' },
-        train: { icon: '🚆', bg: '#5B7FA6' },
-        activity: { icon: '🎿', bg: '#7CCBBF' },
-        food: { icon: '🍽️', bg: '#E88A6B' },
-        spot: { icon: '📍', bg: '#E77B9B' }
+        flight: { svg: '<svg width="26" height="26" viewBox="0 0 44 44" fill="none"><path d="M13 17C17 11 29 12 32 19C35 26 28 33 19 32C12 31 9 22 13 17Z" fill="#BCE0EB" opacity="0.9"/><path d="M11 24L33 14L27 31L22 25L11 24Z" stroke="#2D2528" stroke-width="2" stroke-linejoin="round"/><path d="M22 25L33 14" stroke="#2D2528" stroke-width="1.8"/></svg>' },
+        hotel: { svg: '<svg width="26" height="26" viewBox="0 0 44 44" fill="none"><path d="M13 17C17 11 29 12 32 19C35 26 28 33 19 32C12 31 9 22 13 17Z" fill="#F8D86B" opacity="0.88"/><path d="M11 29V15M33 29V19M11 24H33M14.5 20.5H20.5V24H14.5V20.5Z" stroke="#2D2528" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>' },
+        train: { svg: '<svg width="26" height="26" viewBox="0 0 44 44" fill="none"><path d="M13 17C17 11 29 12 32 19C35 26 28 33 19 32C12 31 9 22 13 17Z" fill="#BCE0EB" opacity="0.9"/><rect x="15" y="12" width="14" height="16" rx="3" stroke="#2D2528" stroke-width="2"/><path d="M15 22H29M18 28L16 32M26 28L28 32" stroke="#2D2528" stroke-width="1.9" stroke-linecap="round"/></svg>' },
+        activity: { svg: '<svg width="26" height="26" viewBox="0 0 44 44" fill="none"><path d="M13 17C17 11 29 12 32 19C35 26 28 33 19 32C12 31 9 22 13 17Z" fill="#C5E5DC" opacity="0.92"/><path d="M22 11V33M12.5 16.5L31.5 27.5M31.5 16.5L12.5 27.5" stroke="#2D2528" stroke-width="2" stroke-linecap="round"/></svg>' },
+        food: { svg: '<svg width="26" height="26" viewBox="0 0 44 44" fill="none"><path d="M13 17C17 11 29 12 32 19C35 26 28 33 19 32C12 31 9 22 13 17Z" fill="#F7ADA3" opacity="0.88"/><path d="M16 12V21M19 12V21M17.5 21V32M26 12C28.5 14 28.5 19 26 21V32" stroke="#2D2528" stroke-width="2" stroke-linecap="round"/></svg>' },
+        spot: { svg: '<svg width="26" height="26" viewBox="0 0 44 44" fill="none"><path d="M13 17C17 11 29 12 32 19C35 26 28 33 19 32C12 31 9 22 13 17Z" fill="#F7ADA3" opacity="0.88"/><path d="M22 33C22 33 30 24.5 30 19C30 14.6 26.4 11 22 11C17.6 11 14 14.6 14 19C14 24.5 22 33 22 33Z" stroke="#2D2528" stroke-width="2"/><circle cx="22" cy="19" r="2.6" stroke="#2D2528" stroke-width="1.9"/></svg>' }
       };
+
+      function formatItinDetailsHtml(rawText) {
+        const txt = String(rawText || '').trim();
+        if (!txt) return '';
+        let summaryPart = txt;
+        let itemsPart = '';
+
+        // Split numbered list sections like "品項包含：1. ...；2. ..."
+        const listSplit = txt.match(/([\s\S]*?)(?:品項包含|預約品項|包含項目|明細|項目)[：:]\s*(1\.\s*[\s\S]*)/);
+        if (listSplit) {
+          summaryPart = listSplit[1].replace(/[。；，,\s]+$/, '').trim();
+          itemsPart = listSplit[2].replace(/[。\s]+$/, '').trim();
+        } else if (/(?:^|\s|；|;)1\.\s+/.test(txt) && /(?:；|;|\n)\s*2\.\s+/.test(txt)) {
+          const idx = txt.search(/1\.\s+/);
+          summaryPart = txt.slice(0, idx).replace(/[：:。；，,\s]+$/, '').trim();
+          itemsPart = txt.slice(idx).replace(/[。\s]+$/, '').trim();
+        }
+
+        const kvRows = [];
+        const freeNotes = [];
+        if (summaryPart) {
+          // Split on Chinese/English commas, semicolons, periods, or newlines (not inside parentheses)
+          const rawTokens = [];
+          let buf = '', depth = 0;
+          for (const ch of summaryPart) {
+            if (ch === '(' || ch === '（') depth++;
+            if (ch === ')' || ch === '）') depth = Math.max(0, depth - 1);
+            if (depth === 0 && (ch === '，' || ch === '。' || ch === '；' || ch === '\n')) {
+              if (buf.trim()) rawTokens.push(buf.trim());
+              buf = '';
+            } else {
+              buf += ch;
+            }
+          }
+          if (buf.trim()) rawTokens.push(buf.trim());
+
+          const kvMap = [
+            [/^航班[：:]\s*(.+)/, '航班'],
+            [/^飛行時間\s*(.+)/, '時長'],
+            [/^起飛\s*(.+)/, '起飛'],
+            [/^抵達\s*(.+)/, '抵達'],
+            [/^入住時間[：:]\s*(.+)/, '入住'],
+            [/^退房時間[：:]\s*(.+)/, '退房'],
+            [/^房型[：:]\s*(.+)/, '房型'],
+            [/^(?:預約號碼|訂單編號|確認碼)[：:]\s*(.+)/, '單號'],
+            [/^總金額[：:\s]*(.+)/, '金額'],
+            [/^人數[：:]\s*(.+)/, '人數'],
+            [/^電話[：:]\s*(.+)/, '電話']
+          ];
+          rawTokens.forEach(tok => {
+            let matched = false;
+            for (const [re, label] of kvMap) {
+              const m = tok.match(re);
+              if (m) { kvRows.push({ k: label, v: m[1].trim() }); matched = true; break; }
+            }
+            if (!matched) {
+              const genericKv = tok.match(/^([^：:]{2,5})[：:]\s*(.+)$/);
+              if (genericKv) kvRows.push({ k: genericKv[1].trim(), v: genericKv[2].trim() });
+              else freeNotes.push(tok);
+            }
+          });
+        }
+
+        let html = '';
+        if (kvRows.length || freeNotes.length) {
+          html += '<div class="itin-kv-list">';
+          kvRows.forEach(r => {
+            html += `<div class="itin-kv-row"><span class="itin-kv-key">${esc(r.k)}</span><span style="flex:1;min-width:0;word-break:break-word">${esc(r.v)}</span></div>`;
+          });
+          if (freeNotes.length) {
+            html += `<div style="font-size:12.5px;color:#5C4650;line-height:1.45;margin-top:2px">${esc(freeNotes.join(' · '))}</div>`;
+          }
+          html += '</div>';
+        }
+
+        if (itemsPart) {
+          const chunks = itemsPart.split(/\s*[；;]\s*(?=\d+\.\s*)|\n+(?=\d+\.\s*)/).map(x => x.trim()).filter(Boolean);
+          if (chunks.length) {
+            html += '<div class="itin-sublist"><div class="itin-sublist-title">預約明細（共 ' + chunks.length + ' 項）</div>';
+            chunks.forEach((ch, ci) => {
+              const cleaned = ch.replace(/^\d+\.\s*/, '').trim();
+              const pm = cleaned.match(/^(.*?)\s*[（(]([^）)]+)[）)]\s*$/);
+              if (pm) {
+                html += `<div class="itin-subitem"><span class="itin-subnum">${ci + 1}</span><div style="flex:1;min-width:0"><div style="font-weight:700">${esc(pm[1].trim())}</div><div class="itin-submeta">${esc(pm[2].trim())}</div></div></div>`;
+              } else {
+                html += `<div class="itin-subitem"><span class="itin-subnum">${ci + 1}</span><div style="flex:1;min-width:0;font-weight:700">${esc(cleaned)}</div></div>`;
+              }
+            });
+            html += '</div>';
+          }
+        }
+        return html;
+      }
 
       function renderStagedItinFiles() {
         const grid = $('itin-stage-grid');
@@ -2475,26 +2594,31 @@ ${text}`;
           `<button type="button" class="itin-day-pill${gi === 0 ? ' active' : ''}" data-jump-day="${gi}"><small>${esc(g.dayLabel)}</small><span>${esc(g.shortDate)}</span></button>`
         ).join('');
 
+        const pinMiniSvg = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" style="flex-shrink:0;margin-top:1px"><path d="M12 21s-6-5.6-6-10a6 6 0 1 1 12 0c0 4.4-6 10-6 10Z" stroke="#2F7E76" stroke-width="2"/><circle cx="12" cy="11" r="2.2" fill="#2F7E76"/></svg>';
+        const copyMiniSvg = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" style="flex-shrink:0"><rect x="9" y="9" width="11" height="11" rx="2" stroke="#6E4E5A" stroke-width="1.9"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" stroke="#6E4E5A" stroke-width="1.9"/></svg>';
+        const warnMiniSvg = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" style="flex-shrink:0;margin-top:1px"><path d="M12 4L3 20H21L12 4Z" stroke="#B86B11" stroke-width="2" stroke-linejoin="round"/><path d="M12 10V14M12 17.5V17.6" stroke="#B86B11" stroke-width="2.1" stroke-linecap="round"/></svg>';
+
         $('itin-list').innerHTML = groups.map((g, gi) => {
           const rowsHtml = g.entries.map(({ it, idx }) => {
             const tui = ITIN_TYPE_UI[it.type] || ITIN_TYPE_UI.spot;
             const titleText = it.title || it.text || '行程項目';
-            const placeHtml = it.place ? `<div><a class="itin-place-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(it.place)}">📍 ${esc(it.place)}</a></div>` : '';
+            const hasTime = Boolean(it.time && !/^-+:?-+$/.test(String(it.time).trim()));
+            const placeHtml = it.place ? `<div><a class="itin-place-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(it.place)}">${pinMiniSvg}<span>${esc(it.place)}</span></a></div>` : '';
             const detailsText = it.details || it.notes || '';
-            const detailsHtml = detailsText ? `<div style="font-size:12.5px;color:var(--muted);margin-top:3px;line-height:1.45;white-space:pre-line">${esc(detailsText)}</div>` : '';
-            const codeHtml = it.code ? `<button type="button" class="itin-code-pill" data-copy-code="${esc(it.code)}">${esc(it.code)} <span>📋</span></button>` : '';
-            const warnHtml = it.warning ? `<div style="font-size:12px;color:#B86B11;margin-top:6px;font-weight:700">⚠️ ${esc(it.warning)}</div>` : '';
+            const detailsHtml = formatItinDetailsHtml(detailsText);
+            const codeHtml = it.code ? `<button type="button" class="itin-code-pill" data-copy-code="${esc(it.code)}">${esc(it.code)}${copyMiniSvg}</button>` : '';
+            const warnHtml = it.warning ? `<div class="itin-warn-box">${warnMiniSvg}<span>${esc(it.warning)}</span></div>` : '';
             const imgHtml = it.img ? `<img src="${it.img}" style="width:100%;max-height:180px;object-fit:cover;border-radius:10px;margin-top:8px;display:block" />` : '';
             return `
               <div class="itin-tl-row">
                 <div class="itin-tl-left">
-                  <div class="itin-tl-time">${esc(it.time || '--:--')}</div>
-                  <div class="itin-tl-icon" style="background:${tui.bg}">${tui.icon}</div>
+                  <div class="itin-tl-time${hasTime ? '' : ' empty'}">${esc(hasTime ? it.time : '彈性')}</div>
+                  <div class="itin-tl-icon">${tui.svg}</div>
                 </div>
-                <div style="flex:1;min-width:0">
+                <div class="itin-item-body">
                   <div class="row-between" style="align-items:flex-start;gap:6px">
-                    <div style="font-size:14.5px;font-weight:800;line-height:1.35;word-break:break-word">${esc(titleText)}</div>
-                    <button type="button" data-del-itin="${idx}" class="chip" style="padding:2px 8px;font-size:11px;flex-shrink:0">✕</button>
+                    <div class="itin-item-title">${esc(titleText)}</div>
+                    <button type="button" data-del-itin="${idx}" class="chip" style="padding:2px 7px;font-size:10.5px;flex-shrink:0;opacity:0.75">✕</button>
                   </div>
                   ${placeHtml}${detailsHtml}${codeHtml}${warnHtml}${imgHtml}
                 </div>
@@ -2503,9 +2627,16 @@ ${text}`;
 
           return `
             <div class="dark-card" id="itin-day-card-${gi}">
-              ${g.weekday ? `<div style="font-size:12px;color:var(--muted);font-weight:700">${esc(g.weekday)}</div>` : ''}
-              <div style="font-size:21px;font-weight:800;line-height:1.25;margin-top:2px">${esc(g.dateTitle)}</div>
-              ${g.daySubtitle ? `<div style="font-size:13px;color:var(--muted);font-weight:700;margin-top:2px;margin-bottom:14px">${esc(g.daySubtitle)}</div>` : '<div style="margin-bottom:12px"></div>'}
+              <div class="itin-day-head">
+                <div>
+                  <div style="display:flex;align-items:center;gap:7px;margin-bottom:3px">
+                    <span class="itin-day-badge">${esc(g.dayLabel)}</span>
+                    ${g.weekday ? `<span style="font-size:12px;color:var(--muted);font-weight:700">${esc(g.weekday)}</span>` : ''}
+                  </div>
+                  <div style="font-size:21px;font-weight:900;line-height:1.2">${esc(g.dateTitle)}</div>
+                </div>
+                ${g.daySubtitle ? `<span class="itin-day-sub">${esc(g.daySubtitle)}</span>` : ''}
+              </div>
               ${rowsHtml}
             </div>`;
         }).join('');
@@ -2671,23 +2802,188 @@ ${text}`;
         toast('已清空行程，可重新丟入檔案整理');
       });
 
-      function renderTickets() {
-        $('ticket-list').innerHTML = state.tickets.length === 0 ? '<div class="dark-card" style="color:var(--muted);font-size:13px">尚未放入票券</div>' :
-          state.tickets.map((t, i) => `<div class="dark-card"><div class="row-between"><strong>${esc(t.title)}</strong><button type="button" data-del-t="${i}" class="chip">✕</button></div>${t.code ? `<div style="font-size:13px;color:var(--yellow);margin-top:4px">${esc(t.code)}</div>` : ''}${t.img ? `<img src="${t.img}" style="width:100%;border-radius:12px;margin-top:8px" />` : ''}</div>`).join('');
+      let stagedTicketImgs = [];
+      let ticketOpenImgs = {};
+
+      function copySimpleText(txt, label) {
+        if (!txt) return;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(txt).catch(() => {});
+        } else {
+          const ta = document.createElement('textarea');
+          ta.value = txt; document.body.appendChild(ta); ta.select();
+          try { document.execCommand('copy'); } catch {}
+          ta.remove();
+        }
+        toast(`已複製${label || ''}：${txt}`);
       }
+
+      function renderStagedTickets() {
+        const grid = $('ticket-stage-grid');
+        const aiBtn = $('ticket-ai-btn');
+        if (!stagedTicketImgs.length) {
+          grid.innerHTML = '';
+          aiBtn.classList.add('hidden');
+          $('ticket-pending-msg').textContent = '';
+          return;
+        }
+        grid.innerHTML = stagedTicketImgs.map((src, i) => `
+          <div class="itin-thumb-box">
+            <img src="${src}" alt="截圖 ${i + 1}" />
+            <button type="button" class="itin-thumb-del" data-del-tstage="${i}">✕</button>
+          </div>`).join('');
+        aiBtn.classList.remove('hidden');
+        $('ticket-ai-label').textContent = `AI 自動整理 ${stagedTicketImgs.length} 張截圖並存入票夾`;
+        $('ticket-pending-msg').textContent = `已選 ${stagedTicketImgs.length} 張截圖，點上方粉紅按鈕即可自動抓出單號、PIN 碼與重點`;
+      }
+
+      function renderTickets() {
+        if (!state.tickets.length) {
+          $('ticket-list').innerHTML = '<div class="dark-card" style="color:var(--muted);font-size:13px;text-align:center">尚未放入票券，上傳訂房或車票截圖即可自動整理</div>';
+          return;
+        }
+        const copySvg = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" style="flex-shrink:0"><rect x="9" y="9" width="11" height="11" rx="2" stroke="#6E4E5A" stroke-width="1.9"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" stroke="#6E4E5A" stroke-width="1.9"/></svg>';
+        $('ticket-list').innerHTML = state.tickets.map((t, i) => {
+          const imgs = Array.isArray(t.imgs) && t.imgs.length ? t.imgs : (t.img ? [t.img] : []);
+          const catBadge = t.category ? `<span class="itin-day-sub" style="padding:1px 8px;font-size:11px;margin-right:6px">${esc(t.category)}</span>` : '';
+          const bookingCode = t.bookingCode || t.code || '';
+          const codePills = [];
+          if (bookingCode) codePills.push(`<button type="button" class="itin-code-pill" data-copy-ticket="${esc(bookingCode)}" data-copy-lbl="單號"><span style="color:#8A6A77;font-family:inherit;font-size:10.5px">單號</span>${esc(bookingCode)}${copySvg}</button>`);
+          if (t.pin) codePills.push(`<button type="button" class="itin-code-pill" style="background:#FFF8E6;border-color:#F0D084" data-copy-ticket="${esc(t.pin)}" data-copy-lbl="PIN 碼"><span style="color:#9A6B16;font-family:inherit;font-size:10.5px">PIN</span>${esc(t.pin)}${copySvg}</button>`);
+          const kv = [];
+          if (t.date) kv.push(`<div class="itin-kv-row"><span class="itin-kv-key">日期</span><span style="flex:1;min-width:0">${esc(t.date)}</span></div>`);
+          if (t.place) kv.push(`<div class="itin-kv-row"><span class="itin-kv-key">地點</span><span style="flex:1;min-width:0"><a target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(t.place)}" style="color:#2F7E76;font-weight:700;text-decoration:none">${esc(t.place)}</a></span></div>`);
+          if (t.summary) kv.push(`<div style="margin-top:6px;padding:8px 10px;border-radius:10px;background:#FFF8FA;border:1px solid #F3E3E9;font-size:12.5px;line-height:1.5;color:#4A333D;white-space:pre-line">${esc(t.summary)}</div>`);
+          const isOpen = ticketOpenImgs[i] !== undefined ? ticketOpenImgs[i] : imgs.length <= 1;
+          const imgSection = imgs.length ? `
+            <div style="margin-top:8px">
+              ${imgs.length > 1 ? `<button type="button" class="chip" style="padding:3px 10px;font-size:11.5px;margin-bottom:6px" data-toggle-timg="${i}">${isOpen ? '⌃ 收起截圖' : '⌄ 展開截圖'}（${imgs.length} 張）</button>` : ''}
+              <div class="${isOpen ? '' : 'hidden'}" style="display:flex;flex-direction:column;gap:8px">
+                ${imgs.map(src => `<img src="${src}" style="width:100%;border-radius:12px;border:1px solid var(--border);display:block" />`).join('')}
+              </div>
+            </div>` : '';
+          return `
+            <div class="dark-card">
+              <div class="row-between" style="align-items:flex-start;gap:8px">
+                <div style="min-width:0;flex:1">
+                  <div style="display:flex;align-items:center;flex-wrap:wrap;gap:4px">${catBadge}<strong style="font-size:15px;line-height:1.35">${esc(t.title)}</strong></div>
+                </div>
+                <button type="button" data-del-t="${i}" class="chip" style="padding:2px 8px;font-size:11px;flex-shrink:0">✕</button>
+              </div>
+              ${codePills.length ? `<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:4px">${codePills.join('')}</div>` : ''}
+              ${kv.length ? `<div class="itin-kv-list">${kv.join('')}</div>` : ''}
+              ${imgSection}
+            </div>`;
+        }).join('');
+      }
+
       $('ticket-img-btn').addEventListener('click', () => { $('ticket-img-input').value = ''; $('ticket-img-input').click(); });
-      $('ticket-img-input').addEventListener('change', (e) => {
-        const f = e.target.files[0]; if (!f) return;
-        const r = new FileReader();
-        r.onload = async (ev) => { state.pendingTicketImg = 'data:image/jpeg;base64,' + await compressImg(ev.target.result, 1000); $('ticket-pending-msg').textContent = '✅ 已附加票券圖片'; };
-        r.readAsDataURL(f);
+      $('ticket-img-input').addEventListener('change', async (e) => {
+        const files = Array.from(e.target.files || []);
+        if (!files.length) return;
+        $('ticket-pending-msg').textContent = '⏳ 正在載入截圖...';
+        for (const f of files) {
+          if (stagedTicketImgs.length >= 10) break;
+          const dataUrl = await new Promise((res) => {
+            const r = new FileReader();
+            r.onload = (ev) => res(ev.target.result);
+            r.readAsDataURL(f);
+          });
+          const b64 = await compressImg(dataUrl, 960);
+          stagedTicketImgs.push('data:image/jpeg;base64,' + b64);
+        }
+        renderStagedTickets();
       });
+      $('ticket-stage-grid').addEventListener('click', (e) => {
+        const b = e.target.closest('[data-del-tstage]');
+        if (!b) return;
+        stagedTicketImgs.splice(Number(b.dataset.delTstage), 1);
+        renderStagedTickets();
+      });
+
+      $('ticket-ai-btn').addEventListener('click', async () => {
+        if (!stagedTicketImgs.length) return;
+        $('ticket-ai-btn').disabled = true;
+        $('ticket-pending-msg').textContent = `⏳ AI 正在閱讀 ${stagedTicketImgs.length} 張截圖並抓取單號與 PIN 碼...`;
+        try {
+          const parts = [
+            { text: '你是一位細心的旅遊票券整理助手。請整合這幾張截圖（可能是同一筆訂單或不同票券），用繁體中文回傳 JSON 陣列，每張獨立訂單／票券一個物件：[{"title":"簡短明確的票券或訂房名稱","category":"住宿或機票或車票或門票或預約","date":"日期或入住退房時間(沒有留空)","bookingCode":"訂房號碼/預約編號/確認碼(沒有留空)","pin":"PIN碼/驗證碼/取票密碼(沒有留空)","place":"地點或地址(沒有留空)","summary":"2到3行重點提醒(每行一個重點，例如房型/人數/領票方式/總金額)"}]。如果所有截圖屬於同一筆訂單，請合併成 1 個物件，不要拆開重複。只回傳 JSON 陣列。' }
+          ];
+          stagedTicketImgs.forEach((src, i) => {
+            const rawB64 = src.split(',')[1] || '';
+            parts.push({ text: `【截圖 ${i + 1}】` });
+            parts.push({ inline_data: { mime_type: 'image/jpeg', data: rawB64 } });
+          });
+          const raw = await callGemini(parts, true, true);
+          const m = raw && raw.match(/\[[\s\S]*\]/);
+          let arr = m ? JSON.parse(m[0]) : null;
+          if (!Array.isArray(arr) || !arr.length) {
+            const mo = raw && raw.match(/\{[\s\S]*\}/);
+            if (mo) arr = [JSON.parse(mo[0])];
+          }
+          if (!Array.isArray(arr) || !arr.length) throw new Error('未能辨識出票券資訊');
+          const imgsCopy = [...stagedTicketImgs];
+          arr.reverse().forEach(obj => {
+            state.tickets.unshift({
+              title: obj.title || '票券憑證',
+              category: obj.category || '',
+              date: obj.date || '',
+              bookingCode: obj.bookingCode || '',
+              code: obj.bookingCode || '',
+              pin: obj.pin || '',
+              place: obj.place || '',
+              summary: obj.summary || '',
+              imgs: imgsCopy
+            });
+          });
+          saveJSON('jp_tickets', state.tickets);
+          stagedTicketImgs = [];
+          renderStagedTickets();
+          renderTickets();
+          toast(`✅ 已整理並存入 ${arr.length} 筆票券！`);
+        } catch (err) {
+          if (err && err.message !== 'NO_KEY') {
+            $('ticket-pending-msg').textContent = `⚠️ 整理失敗：${err.message || '請稍後再試'}`;
+          }
+        } finally {
+          $('ticket-ai-btn').disabled = false;
+        }
+      });
+
       $('ticket-save-btn').addEventListener('click', () => {
         const title = $('ticket-title').value.trim(); if (!title) { toast('請輸入票券名稱'); return; }
-        state.tickets.unshift({ title, code: $('ticket-code').value.trim(), img: state.pendingTicketImg });
-        saveJSON('jp_tickets', state.tickets); $('ticket-title').value = ''; $('ticket-code').value = ''; state.pendingTicketImg = ''; $('ticket-pending-msg').textContent = ''; renderTickets();
+        const codeVal = $('ticket-code').value.trim();
+        const pinVal = $('ticket-pin').value.trim();
+        state.tickets.unshift({
+          title,
+          bookingCode: codeVal,
+          code: codeVal,
+          pin: pinVal,
+          imgs: [...stagedTicketImgs]
+        });
+        saveJSON('jp_tickets', state.tickets);
+        $('ticket-title').value = '';
+        $('ticket-code').value = '';
+        $('ticket-pin').value = '';
+        stagedTicketImgs = [];
+        renderStagedTickets();
+        renderTickets();
+        toast('已手動儲存票券');
       });
-      $('ticket-list').addEventListener('click', (e) => { const b = e.target.closest('[data-del-t]'); if (b) { state.tickets.splice(b.dataset.delT, 1); saveJSON('jp_tickets', state.tickets); renderTickets(); } });
+
+      $('ticket-list').addEventListener('click', (e) => {
+        const del = e.target.closest('[data-del-t]');
+        if (del) { state.tickets.splice(Number(del.dataset.delT), 1); saveJSON('jp_tickets', state.tickets); renderTickets(); return; }
+        const cp = e.target.closest('[data-copy-ticket]');
+        if (cp) { copySimpleText(cp.dataset.copyTicket, cp.dataset.copyLbl); return; }
+        const tg = e.target.closest('[data-toggle-timg]');
+        if (tg) {
+          const idx = Number(tg.dataset.toggleTimg);
+          const cur = ticketOpenImgs[idx] !== undefined ? ticketOpenImgs[idx] : false;
+          ticketOpenImgs[idx] = !cur;
+          renderTickets();
+        }
+      });
 
       function renderStories() {
         $('stories-list').innerHTML = state.stories.length === 0 ? '<div class="dark-card" style="color:var(--muted);font-size:13px">用「導覽」拍過的介紹會自動收藏在這裡</div>' :
